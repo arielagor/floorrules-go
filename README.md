@@ -89,3 +89,7 @@ git config core.hooksPath scripts                               # enable the pre
 - Multi-currency, rule versioning/edit-in-place (rules are disabled and replaced), and a UI.
 - Running on a cluster. Migrations run in a separate Job (`floorsvc migrate`, as a migrator role) and the service only checks the schema version; `RUN_MIGRATIONS=true` is for local development. None of the manifests or Terraform has been applied.
 - The repo is public and CI runs on GitHub Actions. After the day-2 review fixes, every job passed (run 37184234234 on commit 7e45ae3, https://github.com/arielagor/floorrules-go/actions/runs/37184234234). Each step and its output are also documented locally in VERIFY.md.
+
+## License
+
+Copyright (c) 2026 Ariel Agor. Shown as a work sample. All rights reserved: no licence is granted to copy, modify or redistribute this code.

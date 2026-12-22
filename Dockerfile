@@ -2,7 +2,7 @@
 
 # ---- build ----
 # Pinned by digest so a re-tag upstream cannot change what we build with.
-FROM golang:1.27@sha256:e0174e51e81218523251d85d248a90d24c3d5e81543b4f07a5d66229397db190 AS build
+FROM golang:1.27.5@sha256:3e9fdd830830e9c6005d172aefd8a14aa1fd193c9975c6cb244b7810173f6d1a AS build
 WORKDIR /src
 
 # Dependencies first so this layer caches across source changes.
